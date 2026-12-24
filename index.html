@@ -1,0 +1,354 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Jassi Jassu 🌸💗</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ffd1dc, #fbc2eb, #ffe4ec);
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow-x: hidden;
+    padding: 20px;
+}
+
+.container {
+    background: rgba(255,255,255,0.90);
+    padding: 30px 22px;
+    border-radius: 28px;
+    max-width: 440px;
+    width: 100%;
+    box-shadow: 0 10px 35px #d85c9560;
+    position: relative;
+    z-index: 2;
+}
+
+.lock {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    color: #ed5794;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #80536b;
+    line-height: 1.8;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #ff9fc5;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 16px;
+    outline: none;
+}
+
+button {
+    background: #ff6fa5;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 13px 25px;
+    font-size: 16px;
+    margin-top: 18px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px #ff9fc5;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.06);
+}
+
+#error {
+    color: #e53975;
+    margin-top: 12px;
+}
+
+#birthday {
+    display: none;
+    animation: appear 1.2s ease;
+}
+
+.birthday-title {
+    font-size: 30px;
+    font-weight: bold;
+    color: #f05291;
+}
+
+.name {
+    font-size: 38px;
+    color: #e83e83;
+    margin: 10px 0;
+    font-family: cursive;
+}
+
+.cake {
+    font-size: 85px;
+    margin: 15px 0;
+    animation: bounce 2s infinite;
+}
+
+.lily {
+    font-size: 45px;
+    margin: 10px;
+    animation: rotate 4s infinite ease-in-out;
+}
+
+.message {
+    background: #fff0f6;
+    border-radius: 20px;
+    padding: 20px;
+    color: #92516f;
+    line-height: 1.9;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+.heart {
+    font-size: 30px;
+    margin-top: 15px;
+    animation: beat 1s infinite;
+}
+
+.balloon {
+    position: fixed;
+    bottom: -80px;
+    font-size: 35px;
+    animation: float 7s linear infinite;
+    pointer-events: none;
+    z-index: 1;
+}
+
+@keyframes beat {
+    50% {
+        transform: scale(1.3);
+    }
+}
+
+@keyframes bounce {
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes rotate {
+    50% {
+        transform: rotate(12deg);
+    }
+}
+
+@keyframes float {
+    to {
+        transform: translateY(-120vh);
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(.7);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- PASSWORD SCREEN -->
+
+<div class="container" id="lockScreen">
+
+    <div class="lock">🔐</div>
+
+    <h1>A Little Surprise For You 🌷</h1>
+
+    <p>
+        Someone has made something special
+        just for you. Enter the secret password
+        to unlock your surprise! 💗
+    </p>
+
+    <br>
+
+    <input
+        type="password"
+        id="password"
+        placeholder="Enter your password"
+    >
+
+    <button onclick="unlock()">
+        Unlock My Surprise 💕
+    </button>
+
+    <div id="error"></div>
+
+</div>
+
+
+<!-- BIRTHDAY SURPRISE -->
+
+<div class="container" id="birthday">
+
+    <div class="lily">🌸🤍🌸</div>
+
+    <div class="birthday-title">
+        Happy Birthday
+    </div>
+
+    <div class="name">
+        Jassi! 💗
+    </div>
+
+    <p>
+        Today is all about you, beautiful! ✨
+    </p>
+
+    <div class="cake">
+        🎂
+    </div>
+
+    <div class="lily">
+        🌷🤍🌷
+    </div>
+
+    <h2 style="color:#ed5794;">
+        A Special Wish For You
+    </h2>
+
+    <div class="message">
+
+        Happy Birthday Jassi Jassu di balle balleee!! 🌷🌷💓😭
+
+        <br><br>
+
+        Wish you many many more happy returns of the dayyy!! Girli girliii 😝💗 May your coming year be full of happiness, success, love and endless blessings!! Hamesha aise hi haste khelte foolte phalte rehna, life mein jo bhi chaho woh sab mile, saare dreams poore ho aur kabhi kisi cheez ki kami na ho!! 🥹🫶🏻
+
+        <br><br>
+
+        Keep smiling, keep shining and stay the same crazy, energetic Jassuuu!! 😭😂💓
+
+        <br><br>
+
+        Jassi ghar ki yaad nahi aayi tujheeee?! 😭😭😂 Aur haan, milogi toh Hot Wheels gift karungaaa DW 😝🏎️🎁💗
+
+        <br><br>
+
+        With lots of love and warm wishes,
+
+        <br><br>
+
+        <b>Happy Birthday, Jassuuu!! 🎂💗🌷</b>
+
+    </div>
+
+    <div class="heart">💗</div>
+
+    <h2 style="color:#ed5794; margin-top:15px;">
+        Make a Wish! 🕯️
+    </h2>
+
+    <p>
+        May this year bring you endless reasons
+        to smile! 🌷
+    </p>
+
+    <button onclick="location.reload()">
+        🔒 Lock Again
+    </button>
+
+</div>
+
+
+<script>
+
+// PASSWORD
+
+const correctPassword = "25/12/2010";
+
+function unlock() {
+
+    const password =
+    document.getElementById("password").value;
+
+    if(password === correctPassword) {
+
+        document.getElementById("lockScreen").style.display = "none";
+
+        document.getElementById("birthday").style.display = "block";
+
+        createBalloons();
+
+    } else {
+
+        document.getElementById("error").innerText =
+        "Oops! Wrong password. Try again 💔";
+
+    }
+}
+
+
+// ENTER KEY SUPPORT
+
+document.getElementById("password")
+.addEventListener("keydown", function(event) {
+
+    if(event.key === "Enter") {
+        unlock();
+    }
+
+});
+
+
+// FLOATING BALLOONS
+
+function createBalloons() {
+
+    const emojis = ["🎈", "💗", "🌸", "✨", "🎀", "🌷"];
+
+    for(let i = 0; i < 30; i++) {
+
+        let balloon = document.createElement("div");
+
+        balloon.className = "balloon";
+
+        balloon.innerHTML =
+        emojis[Math.floor(Math.random() * emojis.length)];
+
+        balloon.style.left = Math.random() * 100 + "vw";
+
+        balloon.style.animationDelay =
+        Math.random() * 6 + "s";
+
+        document.body.appendChild(balloon);
+
+    }
+}
+
+</script>
+
+</body>
+</html>
